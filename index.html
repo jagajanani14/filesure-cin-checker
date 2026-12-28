@@ -1,0 +1,192 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Validate and decode Indian CIN and LLPIN numbers instantly.">
+
+    <title>CIN Checker | FileSure</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            FILE<span>SURE</span>
+        </div>
+
+        <div class="nav-right">
+            <span class="nav-label">CIN Checker</span>
+            <span class="status-dot"></span>
+            <span class="status-text">Free Tool</span>
+        </div>
+    </nav>
+
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="tag">
+                COMPANY INTELLIGENCE TOOL
+            </div>
+
+            <h1>
+                Know your company.<br>
+                <span>Decode every CIN.</span>
+            </h1>
+
+            <p>
+                Instantly validate and understand Indian company
+                and LLP identification numbers. Get clear,
+                structured information in seconds.
+            </p>
+
+        </section>
+
+
+        <!-- Input Section -->
+        <section class="input-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Check your CIN or LLPIN</h2>
+                    <p>Enter one or multiple identification numbers.</p>
+                </div>
+
+                <span class="input-label">BULK VALIDATION</span>
+            </div>
+
+
+            <label for="cinInput">
+                Identification numbers
+            </label>
+
+            <textarea
+                id="cinInput"
+                placeholder="Example:
+
+L17110MH1973PLC019786
+AAA-1234
+
+Enter one number per line..."
+                rows="7"
+                spellcheck="false"
+            ></textarea>
+
+
+            <div class="input-footer">
+                <span>One number per line</span>
+                <span id="lineCount">0 entries</span>
+            </div>
+
+
+            <div class="button-group">
+
+                <button id="validateBtn" class="primary-btn">
+                    Validate Numbers
+                    <span>→</span>
+                </button>
+
+                <button id="sampleBtn" class="secondary-btn">
+                    Load Sample
+                </button>
+
+                <button id="clearBtn" class="clear-btn">
+                    Clear
+                </button>
+                <button id="copyBtn" class="secondary-btn">Copy Results</button>
+<button id="downloadBtn" class="secondary-btn">Download CSV</button>
+
+            </div>
+
+            <div class="privacy-note">
+                <span>✓</span>
+                Validation happens directly in your browser.
+            </div>
+
+        </section>
+
+
+        <!-- Results Section -->
+        <section class="results-section">
+
+            <div class="results-heading">
+                <div>
+                    <h2>Validation Results</h2>
+                    <p>Detailed information about your entries.</p>
+                </div>
+            </div>
+
+
+            <!-- Summary Cards -->
+            <div class="summary-grid">
+
+                <div class="summary-card">
+                    <span class="summary-label">TOTAL ENTRIES</span>
+                    <h3 id="totalCount">0</h3>
+                    <p>Numbers submitted</p>
+                </div>
+
+                <div class="summary-card valid-card">
+                    <span class="summary-label">VALID</span>
+                    <h3 id="validCount">0</h3>
+                    <p>Correct formats</p>
+                </div>
+
+                <div class="summary-card invalid-card">
+                    <span class="summary-label">INVALID</span>
+                    <h3 id="invalidCount">0</h3>
+                    <p>Need attention</p>
+                </div>
+
+            </div>
+
+
+            <!-- Individual Results -->
+            <div id="results" class="result-list">
+
+                <div class="empty-state">
+                    <div class="empty-icon">⌕</div>
+
+                    <h3>Your results will appear here</h3>
+
+                    <p>
+                        Enter a CIN or LLPIN above and click
+                        Validate Numbers to see the details.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-logo">FILESURE</div>
+
+            <p>
+                Company identification, made simple.
+            </p>
+
+            <span>© 2026 FileSure CIN Checker. Built as a take-home project.</span>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
